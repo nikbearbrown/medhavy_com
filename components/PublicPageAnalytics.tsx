@@ -6,7 +6,7 @@ import { analyticsPage } from './public-analytics-policy.mjs'
 
 type TrackingWindow = Window & Record<string, unknown> & { dataLayer?: unknown[] }
 const settingsKey = 'site-analytics-choice-v1'
-const measurementId = process.env.NEXT_PUBLIC_GA_ID
+const measurementId = process.env.NEXT_PUBLIC_ENABLE_GOOGLE_ANALYTICS === 'true' ? 'G-J5LGPJQSCB' : undefined
 const hosts = ["www.medhavy.com", "medhavy.com"]
 const routes = {"/": "Medhavy", "/about": "About Medhavy", "/projects": "Medhavy projects", "/blog": "Medhavy blog", "/tools": "Medhavy tools"}
 let lastPath: string | null = null
