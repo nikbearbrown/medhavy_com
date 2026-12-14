@@ -16,6 +16,7 @@ export default function PrivacyPolicyPage() {
         </div>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
+          <section className="mb-8"><h2 className="text-2xl font-semibold mb-4">Optional Google Analytics</h2><p>With your permission, Google Analytics measures page views on selected public pages. We send the page address without its query string or fragment, and do not use this setup for advertising or remarketing. Google Analytics may use cookies to distinguish browsers. Analytics is off unless you choose “Allow analytics,” and you can change your choice anytime using “Analytics preferences.” See <a className="underline" href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p></section>
           <section className="mb-8">
             <h2 className="text-2xl font-semibold mb-4">Introduction</h2>
             <p>
